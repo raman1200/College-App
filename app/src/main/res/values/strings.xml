@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Dronacharya Group of Institutions</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="virtual_tour"><u>Virtual Tour</u></string>
+    <string name="how_to_reach_campus"><u>How to reach Campus</u></string>
+    <string name="registrar_gnindia_dronacharya_info"><u>registrar@gnindia.dronacharya.info</u></string>
+    <string name="_0120_2322022_2323853_2323851_56">0120-2322022, 2323853, 2323851 - 56</string>
+    <string name="campus_address">#27, APJ Abdul Kalam Road, Knowledge Park-III, Greater Noida, Uttar Pradesh - 201306</string>
+    <string name="college_campus">COLLEGE CAMPUS</string>
+    <string name="how_to_reach_corporate_office"><u>How to reach Corporate Office</u></string>
+    <string name="info_dronacharya_info"><u>info@dronacharya.info</u></string>
+    <string name="_0124_2253144_2251602_4087145">0124 – 2253144, 2251602, 4087145</string>
+    <string name="office_address"># 76 P, Part – III, Sector – 5, Gurgaon, Haryana – 122001</string>
+    <string name="corporate_office">CORPORATE OFFICE</string>
+    <string name="mission">We, at Dronacharya Group of Institutions, are absolutely committed to serve the society and improve the mode of life by imparting high quality education in the field of Engineering and Management catering to the explicit and implicit needs of the students, society, humanity and industry. ‘Shiksha evam Sahayata’ i.e. Education and Help are the two words etched on our banner soaring higher year after year.</string>
+    <string name="mission_title">Mission</string>
+    <string name="goal">Our goal is to continuously improve the healthy learning environment and facilities being provided to the students to achieve academic excellence for employability as world class Technocrats and Managers, apart from making them noble human beings of a nation growing from strength to strength, dispelling the darkness of ignorance and ameliorating the society by means of philanthropic endeavours.</string>
+    <string name="goal_title">Goal</string>
+    <string name="vision">To impart Quality Education, to give an enviable growth to seekers of learning, to groom them as World Class Engineers and Managers competent to match the expanding expectations of the Corporate World has been ever enlarging vision extending to new horizons of Dronacharya Group of Institutions.</string>
+    <string name="vision_title">Vision</string>
+    <string name="intro"><![CDATA[Dronacharya Group of Institutions, Greater Noida was established in the year 2006. It is also known as DGI Greater Noida and is situated in Greater Noida, Uttar Pradesh. DGI Greater Noida is a private institute affiliated to Dr APJ Abdul Kalam Technical University, Lucknow. The institute is spread over an area of 10 acres of land and is approved by the All India Council for Technical Education (AICTE). DGI Greater Noida offers nine B.Tech programmes and one M.B.A programme. The DGI campus has several basic facilities including hostels, sports, canteen, library, healthcare centre, sports ground, auditorium, IT infrastructure, transport facility, laboratories etc. \n\nDronacharya Group of Institutions, Greater Noida offers admission to undergraduate and postgraduate programmes. DGI Greater Noida admissions are offered to B.Tech and M.B.A programmes. DGI Greater Noida admission to the B.Tech programme is done on the basis of the performance of candidates in UPCET or JEE Main.]]></string>
+    <string name="about">About</string>
+    <string name="hi_student_name">Hi, Student Name</string>
+    <string name="title_activity_drawer">DrawerActivity</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+
+    <string name="Open_Drawer">Open navigation drawer</string>
+    <string name="Close_Drawer">Close navigation drawer</string>
+
+</resources>

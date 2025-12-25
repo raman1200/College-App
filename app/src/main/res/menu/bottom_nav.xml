@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/home"
+        android:title="Home"
+        android:checked="true"
+        android:icon="@drawable/ic_baseline_home_24"/>
+
+    <item
+        android:id="@+id/announcement"
+        android:title="Announcement"
+        android:icon="@drawable/announcement"/>
+
+    <item
+        android:id="@+id/department"
+        android:title="Department"
+        android:icon="@drawable/department"/>
+
+    <item
+        android:id="@+id/event"
+        android:title="Upcoming Events"
+        android:icon="@drawable/upcoming"/>
+    <item
+        android:id="@+id/gallery"
+        android:title="Gallery"
+        android:icon="@drawable/gallery"/>
+
+</menu>
